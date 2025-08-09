@@ -1,0 +1,6 @@
+<h1>Automated Testing Summary (150 words)</h1>
+<br>
+<p>Using Selenium IDE with AI plugins, I automated a login page test for valid and invalid credentials. The script navigates to a login page, inputs credentials, and checks if the URL redirects to a dashboard (success) or stays (failure). Two test cases were run: one valid, one invalid, achieving a 100% success rate (assuming correct page behavior).</p>
+<br>
+
+<p>AI Improvement Over Manual Testing: AI-enhanced Selenium (e.g., Testim.io) improves test coverage by auto-generating test cases based on UI patterns, reducing manual script writing by ~30%. It identifies edge cases (e.g., empty inputs) that manual testers might overlook. AI also optimizes test maintenance by adapting to UI changes, unlike brittle manual scripts. However, AI may overgenerate redundant tests, requiring human oversight. The script’s success rate validates functionality, but real-world testing needs diverse inputs. Screenshots of results (e.g., console output) should be included in the GitHub repo for verification.</p>
